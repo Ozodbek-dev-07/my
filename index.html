@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <button class="new-chat-btn" id="newChatBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                Yangi suhbat
+            </button>
+        </div>
+        
+        <div class="chat-history" id="chatHistory">
+            <!-- Chat history items will be added here -->
+        </div>
+        
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="user-avatar">
+                  
+                  <img src="icons/user.icon.svg" width="30px" alt="user-icon">
+
+                </div>
+                <div class="user-details">
+                    <div class="user-name">Foydalanuvchi</div>
+                    <div class="user-email">user@example.com</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header">
+            <button class="menu-btn" id="menuBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <div class="model-selector">
+                <span class="model-name">AI Assistant 4</span>
+            </div>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <!-- Welcome Screen -->
+            <div class="welcome-screen" id="welcomeScreen">
+                <div class="welcome-content">
+                    <div class="logo">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h1>Sizga qanday yordam bera olaman?</h1>
+                    
+                    <div class="suggestions">
+                        <div class="suggestion-card" data-prompt="Web sayt yaratishni o'rgatib ber">
+                            <div class="suggestion-icon">💻</div>
+                            <div class="suggestion-text">Web sayt yaratish</div>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Python dasturlash tilini qayerdan boshlasam bo'ladi?">
+                            <div class="suggestion-icon">🐍</div>
+                            <div class="suggestion-text">Python o'rganish</div>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Biznes reja qanday tuziladi?">
+                            <div class="suggestion-icon">📊</div>
+                            <div class="suggestion-text">Biznes reja</div>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Machine Learning nima?">
+                            <div class="suggestion-icon">
+                              <img src="icons/robot-ai-svgrepo-com.svg" width="30px" alt="logo">
+                            </div>
+                            <div class="suggestion-text">AI haqida</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Messages -->
+            <div class="messages" id="messages"></div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="input-wrapper">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="Xabar yozing..." 
+                    rows="1"
+                ></textarea>
+                <button class="send-btn" id="sendBtn">
+                    <svg class="send-icon" id="sendIcon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="loader" id="loader"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
